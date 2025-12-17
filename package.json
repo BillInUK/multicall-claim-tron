@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "truffle-flattener": "^1.6.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.0",
+    "ethers": "^6.15.0",
+    "solc": "^0.8.18",
+    "tronbox": "^4.3.0",
+    "tronweb": "^6.0.4",
+    "web3": "^4.16.0"
+  },
+  "scripts": {
+    "flatten": "node scripts/flatten-contracts.js"
+  }
+}
